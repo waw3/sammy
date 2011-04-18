@@ -5,3 +5,5 @@ tmp*
 _layouts
 _site
 .DS_Store
+config.bat
+node_modules
