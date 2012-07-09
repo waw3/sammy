@@ -6,3 +6,5 @@ _layouts
 _site
 .DS_Store
 *.swp
+config.bat
+node_modules
